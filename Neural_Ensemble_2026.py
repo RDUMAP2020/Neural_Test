@@ -26,9 +26,6 @@ logging.basicConfig(
     ]
 )
 
-# ==========================================
-# I. ENHANCED MATHEMATICAL FORMALISM
-# ==========================================
 
 # ==========================================
 # I. ENHANCED MATHEMATICAL FORMALISM
